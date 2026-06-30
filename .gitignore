@@ -1,0 +1,30 @@
+# Python
+.venv/
+venv/
+venv310/
+__pycache__/
+*.py[cod]
+.env
+
+# Firebase Admin SDK key
+**/serviceAccountKey.json
+
+# Next.js
+**/node_modules/
+**/.next/
+
+# VS Code
+.vscode/
+
+smart_energy_backend/test_firebase.py
+
+# Logs
+*.log
+
+# Trained models
+smart_energy_backend/models/*.keras
+smart_energy_backend/models/*.h5
+smart_energy_backend/models/*.pkl
+# OS
+.DS_Store
+Thumbs.db
